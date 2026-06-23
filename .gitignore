@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Databases
+data/*.db
+data/*.sqlite3
+
+# Local model artifacts (trained binaries)
+models/*.joblib
+models/*.pkl
+
+# Scratch scripts/temporary tests
+scratch/
+test_*.py
+
+# Log files
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
